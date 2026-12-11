@@ -1,0 +1,37 @@
+<!--
+Branch names follow Conventional Branch, e.g. feature/BLA-123-short-description.
+The Linear issue ID in the branch name links this PR to Linear, so there's no need to add it below.
+Delete any section that doesn't apply.
+-->
+
+## What changed
+
+<!-- A few sentences on what this PR does. -->
+
+## Why
+
+<!-- The problem or request behind it. Link an ADR or discussion if there is one. -->
+
+## How to test
+
+<!-- Steps a reviewer can follow to check this works. Include any setup, env vars or test data needed. -->
+
+1.
+
+## Screenshots
+
+<!-- Before and after, for UI changes. -->
+
+## Notes for reviewers
+
+<!-- Anything you want a second look at, trade-offs you made, or follow-up work you're leaving for later. -->
+
+## Checklist
+
+- [ ] Branch name follows Conventional Branch and includes the Linear issue ID
+- [ ] I've read and understand every line in this diff, including anything AI-generated
+- [ ] Tests added or updated, and they pass locally
+- [ ] README and CLAUDE.md updated if setup, commands or conventions changed
+- [ ] ADR added if this PR makes an architecture decision
+- [ ] No secrets, credentials or customer data in the diff
+- [ ] Breaking changes or migrations are called out above
